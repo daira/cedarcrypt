@@ -1,0 +1,17 @@
+# SageMath preparser / build artifacts
+*.sage.py
+*.sage.pyc
+*.sage.timing
+.sage/
+
+# Python
+__pycache__/
+*.py[cod]
+*.sobj
+*.spyx.c
+
+# Backups / editor / OS
+*.old
+*~
+*.swp
+.DS_Store
